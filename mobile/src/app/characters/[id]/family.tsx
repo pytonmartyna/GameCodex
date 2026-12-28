@@ -1,17 +1,28 @@
 import { useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { getCharacterAccent } from '@/lib/characters';
+import { useCharacters } from '@/context/CharacterContext';
 
-import {
-  getCharacterAccent,
-  getCharacterById,
-} from '@/lib/characters';
 
 export default function FamilyScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const { getCharacterById, loading } = useCharacters();
   const character = getCharacterById(id);
 
+  if (loading && !character) {
+    return (
+      <Text style={styles.title}>
+        Loading character...
+      </Text>
+    );
+  }
+
   if (!character) {
-    return <Text style={styles.title}>Character not found</Text>;
+    return (
+      <Text style={styles.title}>
+        Character not found
+      </Text>
+    );
   }
 
   const accentColor = getCharacterAccent(character.gameId);
@@ -28,26 +39,28 @@ export default function FamilyScreen() {
       <Text style={styles.title}>{character.name}</Text>
 
       {(Object.entries(character.familyMembers) as [string, string[]][]).map(
-      ([category, members]) => {
-        const familyMembers: string[] = members;
+        ([category, members]) => {
+          const familyMembers: string[] = members;
 
-        return (
-          <View key={category} style={styles.card}>
-            <Text style={styles.heading}>{category}</Text>
+          return (
+            <View key={category} style={styles.card}>
+              <Text style={styles.heading}>{category}</Text>
 
-            {familyMembers.length === 0 ? (
-              <Text style={styles.member}>No known members</Text>
-            ) : (
-              familyMembers.map((member, index) => (
-                <Text key={index} style={styles.member}>
-                  • {member}
+              {familyMembers.length === 0 ? (
+                <Text style={styles.member}>
+                  No known members
                 </Text>
-              ))
-            )}
-          </View>
-        );
-      }
-    )}
+              ) : (
+                familyMembers.map((member, index) => (
+                  <Text key={index} style={styles.member}>
+                    • {member}
+                  </Text>
+                ))
+              )}
+            </View>
+          );
+        }
+      )}
     </ScrollView>
   );
 }

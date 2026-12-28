@@ -8,18 +8,28 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { getCharacterAccent } from '@/lib/characters';
+import { useCharacters } from '@/context/CharacterContext';
 
-import {
-  getCharacterAccent,
-  getCharacterById,
-} from '@/lib/characters';
 
 export default function CharacterDetailsScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
-
+  const {
+    getCharacterById,
+    getCharacterImageUri,
+    loading,
+  } = useCharacters();
   const character = getCharacterById(id);
-  
+
+  if (loading && !character) {
+    return (
+      <View style={styles.container}>
+        <Text style={styles.title}>Loading character...</Text>
+      </View>
+    );
+  }
+
   if (!character) {
     return (
       <View style={styles.container}>
@@ -49,7 +59,7 @@ export default function CharacterDetailsScreen() {
       <ScrollView contentContainerStyle={styles.content}>
         <View style={[styles.portraitFrame, { borderColor: accentColor }]}>
           <Image
-            source={{ uri: character.imageUrl }}
+            source={{ uri: getCharacterImageUri(character) }}
             style={styles.portrait}
             resizeMode="contain"
           />

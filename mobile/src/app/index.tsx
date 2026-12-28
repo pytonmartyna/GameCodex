@@ -1,11 +1,83 @@
-import { FlatList, Image, StyleSheet, Text, View } from 'react-native';
+import {
+  ActivityIndicator,
+  FlatList,
+  Image,
+  Pressable,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { Pressable } from 'react-native';
-import characters from '../data/characters.json';
+
+import { useCharacters } from '@/context/CharacterContext';
 
 export default function HomeScreen() {
   const router = useRouter();
+
+  const {
+    characters,
+    loading,
+    error,
+    source,
+    getCharacterImageUri,
+  } = useCharacters();
+
+  if (loading && characters.length === 0) {
+    return (
+      <SafeAreaView style={styles.container}>
+        <View
+          style={{
+            flex: 1,
+            justifyContent: 'center',
+            alignItems: 'center',
+          }}
+        >
+          <ActivityIndicator size="large" color="#70BDE8" />
+          <Text style={{ color: '#A8B4C3', marginTop: 16 }}>
+            Loading character archive...
+          </Text>
+        </View>
+      </SafeAreaView>
+    );
+  }
+
+  if (error && characters.length === 0) {
+    return (
+      <SafeAreaView style={styles.container}>
+        <View
+          style={{
+            flex: 1,
+            justifyContent: 'center',
+            alignItems: 'center',
+            padding: 24,
+          }}
+        >
+          <Text
+            style={{
+              color: '#FFFFFF',
+              fontSize: 20,
+              fontWeight: '700',
+              textAlign: 'center',
+            }}
+          >
+            Archive unavailable
+          </Text>
+          <Text
+            style={{
+              color: '#A8B4C3',
+              textAlign: 'center',
+              marginTop: 12,
+            }}
+          >
+            Connect to the internet to download characters
+            for the first time.
+          </Text>
+        </View>
+      </SafeAreaView>
+    );
+  }
+
   return (
     <SafeAreaView style={styles.container}>
       <FlatList
@@ -16,10 +88,32 @@ export default function HomeScreen() {
         contentContainerStyle={styles.listContent}
         ListHeaderComponent={
           <View style={styles.header}>
-            <Text style={styles.subtitle}>CHARACTER ARCHIVE</Text>
-            <Text style={styles.title}>GAME CODEX</Text>
+            <Text style={styles.subtitle}>
+              CHARACTER ARCHIVE
+            </Text>
+
+            <Text style={styles.title}>
+              GAME CODEX
+            </Text>
+
             <Text style={styles.description}>
-              Explore {characters.length} characters across two worlds.
+              Explore {characters.length} characters
+              across two worlds.
+            </Text>
+
+            <Text
+              style={{
+                color:
+                  source === 'cache'
+                    ? '#E1B86A'
+                    : '#8EAD80',
+                fontSize: 12,
+                marginTop: 12,
+              }}
+            >
+              {source === 'cache'
+                ? '● Using saved character data'
+                : '● Character data loaded from internet'}
             </Text>
           </View>
         }
@@ -31,23 +125,24 @@ export default function HomeScreen() {
             : '#8EAD80';
 
           return (
-            
-              <Pressable
-                onPress={() =>
-                  router.push({
-                    pathname: '/characters/[id]',
-                    params: { id: String(item.id) },
-                  })
-                }
-                style={({ pressed }) => [
-                  styles.card,
-                  { borderColor: accentColor },
-                  pressed && { opacity: 0.75, transform: [{ scale: 0.98 }] },
-                ]}
-              >
-
+            <Pressable
+              onPress={() =>
+                router.push({
+                  pathname: '/characters/[id]',
+                  params: { id: String(item.id) },
+                })
+              }
+              style={({ pressed }) => [
+                styles.card,
+                { borderColor: accentColor },
+                pressed && {
+                  opacity: 0.75,
+                  transform: [{ scale: 0.98 }],
+                },
+              ]}
+            >
               <Image
-                source={{ uri: item.imageUrl }}
+                source={{ uri: getCharacterImageUri(item) }}
                 style={styles.image}
                 resizeMode="contain"
               />

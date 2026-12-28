@@ -1,13 +1,11 @@
 import { useLocalSearchParams } from 'expo-router';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-
-import {
-  getCharacterAccent,
-  getCharacterById,
-} from '@/lib/characters';
+import { getCharacterAccent } from '@/lib/characters';
+import { useCharacters } from '@/context/CharacterContext';
 
 export default function AbilitiesScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const { getCharacterById, loading } = useCharacters();
   const character = getCharacterById(id);
 
   if (!character) {
