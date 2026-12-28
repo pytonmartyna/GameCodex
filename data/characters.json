@@ -2,7 +2,7 @@
   {
     "id": 1,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Kratos",
+    "imageUrl": "https://gmedia.playstation.com/is/image/SIEPDC/section5a-characters-kratos?fmt=png-alpha&scl=1",
     "name": "Kratos",
     "origin": "Sparta, Greece",
     "height": "194 cm (approximate)",
@@ -51,7 +51,7 @@
   {
     "id": 2,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Atreus",
+    "imageUrl": "https://static.wikia.nocookie.net/bohaterowie/images/7/7f/GOW_Ragnarok_Atreus_Render.png/revision/latest?cb=20241030145917&path-prefix=pl",
     "name": "Atreus",
     "origin": "Midgard",
     "height": "Not officially confirmed",
@@ -96,7 +96,7 @@
   {
     "id": 3,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Odin",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/c/c0/Odin_Render.png/revision/latest?cb=20251130123752",
     "name": "Odin",
     "origin": "Asgard",
     "height": "Not officially confirmed",
@@ -141,7 +141,7 @@
   {
     "id": 4,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Thor",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/e/e9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.45.43.png/revision/latest?cb=20230127102918",
     "name": "Thor",
     "origin": "Asgard",
     "height": "Not officially confirmed",
@@ -186,7 +186,7 @@
   {
     "id": 5,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Freya",
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/3/38/GoWR_Freya.webp/revision/latest?cb=20221124025413&path-prefix=protagonist",
     "name": "Freya",
     "origin": "Vanaheim",
     "height": "Not officially confirmed",
@@ -231,7 +231,7 @@
   {
     "id": 6,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Sindri",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/b/bb/Sindri2018.png/revision/latest?cb=20240225235738",
     "name": "Sindri",
     "origin": "Svartalfheim",
     "height": "Not officially confirmed",
@@ -276,7 +276,7 @@
   {
     "id": 7,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Brok",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/3/32/Brok_profile.png/revision/latest/scale-to-width/360?cb=20240226000115",
     "name": "Brok",
     "origin": "Svartalfheim",
     "height": "Not officially confirmed",
@@ -321,7 +321,7 @@
   {
     "id": 8,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Mimir",
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/0/02/Mimir_GoW.webp/revision/latest?cb=20241107124649&path-prefix=protagonist",
     "name": "Mimir",
     "origin": "Originally from a land outside the Norse realms",
     "height": "Not applicable in his current form",
@@ -366,7 +366,7 @@
   {
     "id": 9,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Heimdall",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/b/b9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.40.10.png/revision/latest?cb=20230127120924",
     "name": "Heimdall",
     "origin": "Asgard",
     "height": "Not officially confirmed",
@@ -411,7 +411,7 @@
   {
     "id": 10,
     "gameId": 1,
-    "imageUrl": "https://placehold.co/600x800/202938/FFFFFF/png?text=Angrboda",
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/9/94/Angrboda.png/revision/latest?cb=20231111175323",
     "name": "Angrboda",
     "origin": "Jötunheim",
     "height": "Not officially confirmed",
@@ -456,7 +456,7 @@
   {
     "id": 11,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Ellie",
+    "imageUrl": "https://static.wikia.nocookie.net/bohaterowie/images/2/20/Ellie_%28TLOU2_Render%29.png/revision/latest?cb=20230221174520&path-prefix=pl",
     "name": "Ellie Williams",
     "origin": "Boston, Massachusetts",
     "height": "Not officially confirmed",
@@ -501,7 +501,7 @@
   {
     "id": 12,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Joel",
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/1/18/JoelTLOU2.png/revision/latest/scale-to-width/360?cb=20250422161531&path-prefix=pl",
     "name": "Joel Miller",
     "origin": "Texas, United States",
     "height": "Not officially confirmed",
@@ -546,7 +546,7 @@
   {
     "id": 13,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Abby",
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/7/72/AbbyPart2.webp/revision/latest?cb=20230621132114&path-prefix=pl",
     "name": "Abby Anderson",
     "origin": "United States",
     "height": "Not officially confirmed",
@@ -591,7 +591,7 @@
   {
     "id": 14,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Tommy",
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/2/22/Tommy_Seattle.png/revision/latest?cb=20200625162941&path-prefix=protagonist",
     "name": "Tommy Miller",
     "origin": "Texas, United States",
     "height": "Not officially confirmed",
@@ -636,7 +636,7 @@
   {
     "id": 15,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Dina",
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/3/39/Dina-TLOU.png/revision/latest?cb=20210622204826&path-prefix=protagonist",
     "name": "Dina",
     "origin": "United States",
     "height": "Not officially confirmed",
@@ -681,7 +681,7 @@
   {
     "id": 16,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Lev",
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/b/ba/Lev-TLOU.png/revision/latest?cb=20220417061750&path-prefix=protagonist",
     "name": "Lev",
     "origin": "Seraphite community, Seattle",
     "height": "Not officially confirmed",
@@ -726,7 +726,7 @@
   {
     "id": 17,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Yara",
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/3/39/Yara.png/revision/latest/scale-to-width-down/705?cb=20200622013646",
     "name": "Yara",
     "origin": "Seraphite community, Seattle",
     "height": "Not officially confirmed",
@@ -771,7 +771,7 @@
   {
     "id": 18,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Jesse",
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/2/27/Jesse_Seattle_Profile.png/revision/latest/scale-to-width-down/250?cb=20200625032910",
     "name": "Jesse",
     "origin": "Jackson, Wyoming",
     "height": "Not officially confirmed",
@@ -816,7 +816,7 @@
   {
     "id": 19,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Owen",
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/7/7d/Owen-Moore.webp/revision/latest?cb=20231120170700&path-prefix=pl",
     "name": "Owen Moore",
     "origin": "United States",
     "height": "Not officially confirmed",
@@ -861,7 +861,7 @@
   {
     "id": 20,
     "gameId": 2,
-    "imageUrl": "https://placehold.co/600x800/26352D/FFFFFF/png?text=Mel",
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/e/ee/Mel.png/revision/latest/scale-to-width-down/250?cb=20200625222434",
     "name": "Mel",
     "origin": "United States",
     "height": "Not officially confirmed",
