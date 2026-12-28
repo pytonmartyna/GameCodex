@@ -1,0 +1,906 @@
+[
+  {
+    "id": 1,
+    "gameId": 1,
+    "imageUrl": "https://gmedia.playstation.com/is/image/SIEPDC/section5a-characters-kratos?fmt=png-alpha&scl=1",
+    "name": "Kratos",
+    "origin": "Sparta, Greece",
+    "height": "194 cm (approximate)",
+    "age": "Over 1,000 years (estimated)",
+    "familyMembers": {
+      "Greek family": ["Zeus (father)", "Callisto (mother)", "Lysandra (first wife)", "Calliope (daughter)"],
+      "Norse family": ["Faye (second wife)", "Atreus (son)"]
+    },
+    "allies": ["Atreus", "Mimir", "Freya", "Brok", "Sindri"],
+    "enemies": ["Odin", "Thor", "Heimdall", "Baldur", "Zeus", "Ares"],
+    "personality": "Disciplined, protective, stoic, reflective and compassionate beneath his reserved exterior",
+    "voicedBy": "Christopher Judge",
+    "lifeStatus": "alive",
+    "playable": true,
+    "lore": {
+      "background": "Kratos is a former Spartan commander and the son of Zeus. After Ares manipulated him into killing his first wife and daughter, Kratos took revenge and eventually brought destruction to the Greek pantheon. Seeking a different life, he travelled to the Norse realms, married Faye and became the father of Atreus. During Ragnarök, he must confront his violent past while protecting his son and learning that leadership does not have to depend on fear or destruction.",
+      "role": "Main protagonist, father of Atreus and former Greek God of War"
+    },
+    "abilities": {
+      "specialization": "Divine Strength and Weapon Combat",
+      "description": "Kratos combines extraordinary physical strength, extensive combat experience and mastery of several magical weapons.",
+      "skills": [
+        {
+          "name": "Leviathan Axe",
+          "description": "Uses a frost-enchanted axe for close combat, ranged attacks and freezing enemies. The weapon can be recalled directly to his hand."
+        },
+        {
+          "name": "Blades of Chaos",
+          "description": "Wields chained blades infused with fire to strike distant opponents, pull enemies closer and control groups of attackers."
+        },
+        {
+          "name": "Draupnir Spear",
+          "description": "Uses a magical spear capable of producing copies that can be thrown and detonated, combining Spartan technique with magical versatility."
+        },
+        {
+          "name": "Shield Mastery",
+          "description": "Blocks, parries and counters enemy attacks, creating opportunities for powerful retaliatory strikes."
+        },
+        {
+          "name": "Spartan Rage",
+          "description": "Channels divine fury into devastating combat techniques, increased aggression and, depending on the selected form, defensive or healing effects."
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/bohaterowie/images/7/7f/GOW_Ragnarok_Atreus_Render.png/revision/latest?cb=20241030145917&path-prefix=pl",
+    "name": "Atreus",
+    "origin": "Midgard",
+    "height": "Not officially confirmed",
+    "age": "Approximately 14",
+    "familyMembers": {
+      "Parents": ["Kratos (father)", "Faye (mother)"],
+      "Greek ancestry": ["Zeus (grandfather)", "Callisto (great-grandmother)"]
+    },
+    "allies": ["Kratos", "Mimir", "Angrboda", "Freya", "Sindri", "Brok"],
+    "enemies": ["Odin", "Heimdall", "Baldur"],
+    "personality": "Curious, compassionate, brave, idealistic and occasionally impulsive",
+    "voicedBy": "Sunny Suljic",
+    "lifeStatus": "alive",
+    "playable": true,
+    "lore": {
+      "background": "Atreus, also known as Loki, is the son of Kratos and the Jötunn Faye. Raised in Midgard, he learns that he carries both divine and Giant heritage. During Ragnarök, he searches for answers about the Giants, investigates the prophecies surrounding his identity and forms a friendship with Angrboda. His growing independence creates tension with Kratos, but their journey ultimately teaches them to trust one another and choose their own paths.",
+      "role": "Playable protagonist, son of Kratos and seeker of the Giants' legacy"
+    },
+    "abilities": {
+      "specialization": "Archery, Shapeshifting and Giant Magic",
+      "description": "Atreus combines skilled archery with magical abilities inherited from his divine and Jötunn ancestry.",
+      "skills": [
+        {
+          "name": "Archery",
+          "description": "Uses a bow for accurate ranged attacks and can enhance arrows with magical effects."
+        },
+        {
+          "name": "Shapeshifting",
+          "description": "Transforms into powerful animal forms, including a bear and a wolf, using abilities connected to his supernatural heritage."
+        },
+        {
+          "name": "Soul Manipulation",
+          "description": "Learns to interact with souls and transfer them between vessels through knowledge of Giant magic."
+        },
+        {
+          "name": "Linguistics",
+          "description": "Reads ancient inscriptions, understands runic texts and communicates across different cultures and languages."
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/c/c0/Odin_Render.png/revision/latest?cb=20251130123752",
+    "name": "Odin",
+    "origin": "Asgard",
+    "height": "Not officially confirmed",
+    "age": "Unknown; ancient Norse god",
+    "familyMembers": {
+      "Children": ["Thor", "Baldur", "Týr"],
+      "Other relatives": ["Heimdall (associated with the Aesir family)", "Magni (grandson)", "Modi (grandson)", "Sif (daughter-in-law)"]
+    },
+    "allies": ["Thor", "Heimdall", "Asgardian forces", "Einherjar"],
+    "enemies": ["Kratos", "Freya", "Brok", "Sindri", "The Giants"],
+    "personality": "Manipulative, intelligent, calculating, obsessive and outwardly charismatic",
+    "voicedBy": "Richard Schiff",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Odin is the All-Father and ruler of Asgard. Obsessed with knowledge and the possibility of avoiding his foretold death, he manipulates gods, mortals and Giants in pursuit of answers. He attempts to gain Atreus's trust while secretly working against Kratos and his allies. His fear of the unknown and determination to control fate make him the central antagonist of Ragnarök.",
+      "role": "Main antagonist, ruler of Asgard and leader of the Aesir"
+    },
+    "abilities": {
+      "specialization": "Runic Magic, Illusion and Manipulation",
+      "description": "Odin uses powerful magic, accumulated knowledge and deception rather than relying exclusively on physical strength.",
+      "skills": [
+        {
+          "name": "Runic Magic",
+          "description": "Casts powerful spells and magical attacks using his extensive knowledge of runes and ancient sorcery."
+        },
+        {
+          "name": "Teleportation",
+          "description": "Uses magic to move rapidly during combat and reposition himself against opponents."
+        },
+        {
+          "name": "Disguise and Deception",
+          "description": "Conceals his identity and manipulates others through carefully constructed lies and magical impersonation."
+        },
+        {
+          "name": "Spear Combat",
+          "description": "Wields the legendary spear Gungnir, combining magical attacks with precise weapon techniques."
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/e/e9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.45.43.png/revision/latest?cb=20230127102918",
+    "name": "Thor",
+    "origin": "Asgard",
+    "height": "Not officially confirmed",
+    "age": "Unknown; ancient Norse god",
+    "familyMembers": {
+      "Parents": ["Odin (father)"],
+      "Immediate family": ["Sif (wife)", "Magni (son)", "Modi (son)", "Thrúd (daughter)"]
+    },
+    "allies": ["Odin", "Sif", "Thrúd", "Asgardian forces"],
+    "enemies": ["Kratos", "The Giants", "Jörmungandr"],
+    "personality": "Aggressive, intimidating, guilt-ridden, loyal and emotionally conflicted",
+    "voicedBy": "Ryan Hurst",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Thor is the Aesir god of thunder and one of Odin's most feared warriors. Known for his brutal campaigns against the Giants, he carries deep emotional scars and struggles with the expectations imposed by his father. His confrontations with Kratos reveal both his destructive strength and his desire to protect his surviving family. During Ragnarök, Thor is forced to question his obedience to Odin.",
+      "role": "Major antagonist, god of thunder and son of Odin"
+    },
+    "abilities": {
+      "specialization": "Lightning Manipulation and Hammer Combat",
+      "description": "Thor possesses immense divine strength and controls lightning through his enchanted hammer, Mjölnir.",
+      "skills": [
+        {
+          "name": "Mjölnir",
+          "description": "Wields a powerful hammer capable of devastating melee strikes, ranged attacks and returning to its owner."
+        },
+        {
+          "name": "Lightning Manipulation",
+          "description": "Channels electricity into his attacks and creates destructive lightning-based effects."
+        },
+        {
+          "name": "Divine Strength",
+          "description": "Overwhelms opponents through extraordinary physical power and durability."
+        },
+        {
+          "name": "Aerial Combat",
+          "description": "Uses the momentum and power of Mjölnir to launch himself through the air and strike from unexpected directions."
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/3/38/GoWR_Freya.webp/revision/latest?cb=20221124025413&path-prefix=protagonist",
+    "name": "Freya",
+    "origin": "Vanaheim",
+    "height": "Not officially confirmed",
+    "age": "Unknown; ancient Vanir goddess",
+    "familyMembers": {
+      "Immediate family": ["Baldur (son)", "Odin (former husband)"],
+      "Vanir family": ["Freyr (brother)"]
+    },
+    "allies": ["Kratos", "Atreus", "Mimir", "Freyr", "Brok", "Sindri"],
+    "enemies": ["Odin", "Asgardian forces"],
+    "personality": "Strong-willed, compassionate, intelligent, independent and deeply protective",
+    "voicedBy": "Danielle Bisutti",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Freya is a powerful Vanir goddess and former queen of the Valkyries. Her marriage to Odin became a source of suffering, while her efforts to protect Baldur ultimately contributed to his tragic fate. After initially seeking revenge against Kratos for killing her son, she gradually recognizes Odin as their shared enemy. Throughout Ragnarök, Freya rebuilds her independence and becomes an essential ally in the struggle against Asgard.",
+      "role": "Major companion, Vanir goddess and former queen of the Valkyries"
+    },
+    "abilities": {
+      "specialization": "Vanir Magic, Archery and Combat",
+      "description": "Freya combines ancient Vanir sorcery with exceptional combat experience and magical support abilities.",
+      "skills": [
+        {
+          "name": "Vanir Magic",
+          "description": "Uses nature-based magic, magical restraints and enchantments to weaken or immobilize opponents."
+        },
+        {
+          "name": "Archery",
+          "description": "Employs enchanted arrows to support allies and affect enemies with magical effects."
+        },
+        {
+          "name": "Valkyrie Combat",
+          "description": "Uses her combat training and supernatural agility to perform powerful attacks."
+        },
+        {
+          "name": "Shapeshifting",
+          "description": "Can assume a falcon form through her magical abilities."
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/b/bb/Sindri2018.png/revision/latest?cb=20240225235738",
+    "name": "Sindri",
+    "origin": "Svartalfheim",
+    "height": "Not officially confirmed",
+    "age": "Unknown",
+    "familyMembers": {
+      "Immediate family": ["Brok (brother)"],
+      "Other relatives": []
+    },
+    "allies": ["Brok", "Kratos", "Atreus", "Mimir", "Freya"],
+    "enemies": ["Odin", "Asgardian forces"],
+    "personality": "Meticulous, anxious, generous, intelligent and emotionally sensitive",
+    "voicedBy": "Adam J. Harrington",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Sindri is a highly skilled dwarven blacksmith who works alongside his brother Brok. Together they are responsible for forging legendary weapons, including Mjölnir and the Leviathan Axe. Sindri provides equipment and shelter to Kratos and Atreus, often placing their needs before his own. The events of Ragnarök and the death of his brother profoundly change his relationship with his former friends.",
+      "role": "Supporting character, master blacksmith and brother of Brok"
+    },
+    "abilities": {
+      "specialization": "Blacksmithing, Enchanting and Craftsmanship",
+      "description": "Sindri specializes in creating, repairing and improving powerful weapons and magical equipment.",
+      "skills": [
+        {
+          "name": "Weapon Crafting",
+          "description": "Creates and improves advanced weapons using rare materials and dwarven craftsmanship."
+        },
+        {
+          "name": "Magical Enchanting",
+          "description": "Enhances equipment with magical properties that improve its effectiveness."
+        },
+        {
+          "name": "Dwarven Engineering",
+          "description": "Designs specialized tools and equipment to overcome obstacles."
+        },
+        {
+          "name": "Realm Travel",
+          "description": "Uses dwarven techniques and magical pathways to move between locations in unusual ways."
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/3/32/Brok_profile.png/revision/latest/scale-to-width/360?cb=20240226000115",
+    "name": "Brok",
+    "origin": "Svartalfheim",
+    "height": "Not officially confirmed",
+    "age": "Unknown",
+    "familyMembers": {
+      "Immediate family": ["Sindri (brother)"],
+      "Other relatives": []
+    },
+    "allies": ["Sindri", "Kratos", "Atreus", "Mimir", "Freya"],
+    "enemies": ["Odin", "Asgardian forces"],
+    "personality": "Blunt, sarcastic, courageous, loyal and surprisingly perceptive",
+    "voicedBy": "Robert Craighead",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Brok is a dwarven blacksmith and Sindri's brother. His rough language and direct manner contrast with Sindri's cautious personality, but the brothers share extraordinary craftsmanship. Brok helps Kratos throughout the Norse saga and proves to be remarkably perceptive when others are deceived. His death during Ragnarök becomes one of the story's most significant tragedies.",
+      "role": "Supporting character, legendary blacksmith and brother of Sindri"
+    },
+    "abilities": {
+      "specialization": "Weapon Forging and Practical Craftsmanship",
+      "description": "Brok is renowned for crafting and improving legendary equipment through exceptional dwarven skill.",
+      "skills": [
+        {
+          "name": "Blacksmithing",
+          "description": "Forges and repairs high-quality weapons and armor using rare materials."
+        },
+        {
+          "name": "Weapon Upgrades",
+          "description": "Improves the effectiveness and durability of equipment for combat."
+        },
+        {
+          "name": "Material Knowledge",
+          "description": "Recognizes unusual crafting materials and understands their practical and magical applications."
+        },
+        {
+          "name": "Practical Insight",
+          "description": "Notices inconsistencies in people's behavior and often identifies problems overlooked by others."
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/0/02/Mimir_GoW.webp/revision/latest?cb=20241107124649&path-prefix=protagonist",
+    "name": "Mimir",
+    "origin": "Originally from a land outside the Norse realms",
+    "height": "Not applicable in his current form",
+    "age": "Unknown; centuries old",
+    "familyMembers": {
+      "Known family": [],
+      "Close companions": ["Kratos", "Atreus", "Freya"]
+    },
+    "allies": ["Kratos", "Atreus", "Freya", "Brok", "Sindri"],
+    "enemies": ["Odin", "Asgardian forces"],
+    "personality": "Wise, witty, talkative, loyal and empathetic",
+    "voicedBy": "Alastair Duncan",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Mimir is known as the Smartest Man Alive and previously served as Odin's adviser. After falling out of favor with the All-Father, he was imprisoned in a tree. Kratos eventually severed his head, and Freya magically reanimated it, allowing Mimir to continue speaking despite his physical death. Throughout Ragnarök, he serves as a trusted adviser and storyteller, helping Kratos and Atreus understand the history and politics of the Nine Realms.",
+      "role": "Companion, adviser and expert on Norse history and mythology"
+    },
+    "abilities": {
+      "specialization": "Knowledge, Languages and Strategy",
+      "description": "Mimir contributes through intelligence, experience and strategic advice rather than direct combat.",
+      "skills": [
+        {
+          "name": "Historical Knowledge",
+          "description": "Explains the history of the gods, Giants and Nine Realms."
+        },
+        {
+          "name": "Linguistics",
+          "description": "Understands ancient languages, legends and cultural traditions."
+        },
+        {
+          "name": "Strategic Advice",
+          "description": "Helps allies interpret threats, identify weaknesses and make informed decisions."
+        },
+        {
+          "name": "Magical Sight",
+          "description": "His enchanted eyes possess special properties associated with travel and observation."
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/b/b9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.40.10.png/revision/latest?cb=20230127120924",
+    "name": "Heimdall",
+    "origin": "Asgard",
+    "height": "Not officially confirmed",
+    "age": "Unknown; ancient Norse god",
+    "familyMembers": {
+      "Aesir connections": ["Odin (All-Father)"],
+      "Other relatives": []
+    },
+    "allies": ["Odin", "Asgardian forces"],
+    "enemies": ["Kratos", "Atreus", "Freya"],
+    "personality": "Arrogant, cruel, mocking, perceptive and fiercely loyal to Odin",
+    "voicedBy": "Scott Porter",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Heimdall is a powerful Aesir god who serves Odin and protects Asgard. His ability to perceive the intentions of others makes him extremely difficult to defeat in combat. He frequently humiliates those he considers inferior, including Atreus. A prophecy warning that Heimdall threatens Atreus's life eventually leads Kratos to confront him.",
+      "role": "Antagonist, guardian of Asgard and servant of Odin"
+    },
+    "abilities": {
+      "specialization": "Foresight, Reflexes and Magical Combat",
+      "description": "Heimdall excels at anticipating attacks and avoiding danger before it reaches him.",
+      "skills": [
+        {
+          "name": "Intent Perception",
+          "description": "Reads an opponent's intentions, allowing him to predict attacks and respond before they land."
+        },
+        {
+          "name": "Enhanced Reflexes",
+          "description": "Dodges and counters attacks with exceptional speed and precision."
+        },
+        {
+          "name": "Bifrost Magic",
+          "description": "Channels Bifrost energy into attacks that can inflict dangerous magical effects."
+        },
+        {
+          "name": "Sword Combat",
+          "description": "Uses the sword Hofud alongside his supernatural awareness."
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "gameId": 1,
+    "imageUrl": "https://static.wikia.nocookie.net/godofwar/images/9/94/Angrboda.png/revision/latest?cb=20231111175323",
+    "name": "Angrboda",
+    "origin": "Jötunheim",
+    "height": "Not officially confirmed",
+    "age": "Approximately 14",
+    "familyMembers": {
+      "Known family": ["Grýla (grandmother)"],
+      "Other relatives": ["Unnamed parents"]
+    },
+    "allies": ["Atreus", "Kratos", "Fenrir", "Jalla"],
+    "enemies": ["Odin", "Forces threatening the Giants"],
+    "personality": "Kind, creative, independent, thoughtful and courageous",
+    "voicedBy": "Laya DeLeon Hayes",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Angrboda is a young Giant living in the hidden realm of Jötunheim. She meets Atreus while he searches for answers about Loki and the prophecies of the Giants. As one of the guardians of her people's surviving history, she preserves knowledge and magical objects left behind by the Jötnar. Her friendship with Atreus helps him understand his heritage and question the idea that his future has already been decided.",
+      "role": "Supporting character, young Jötunn and friend of Atreus"
+    },
+    "abilities": {
+      "specialization": "Giant Magic, Knowledge and Animal Care",
+      "description": "Angrboda uses Jötunn magic and inherited knowledge to protect the surviving legacy of the Giants.",
+      "skills": [
+        {
+          "name": "Giant Magic",
+          "description": "Uses magical techniques inherited from Jötunn traditions."
+        },
+        {
+          "name": "Portal Travel",
+          "description": "Uses special magical pathways to move through Jötunheim."
+        },
+        {
+          "name": "Animal Handling",
+          "description": "Works closely with animals and magical creatures, including her companion Jalla."
+        },
+        {
+          "name": "Preserving Giant Lore",
+          "description": "Safeguards the memories, prophecies and remaining cultural knowledge of the Giants."
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/bohaterowie/images/2/20/Ellie_%28TLOU2_Render%29.png/revision/latest?cb=20230221174520&path-prefix=pl",
+    "name": "Ellie Williams",
+    "origin": "Boston, Massachusetts",
+    "height": "Not officially confirmed",
+    "age": "19",
+    "familyMembers": {
+      "Biological family": ["Anna (mother)"],
+      "Chosen family": ["Joel Miller (surrogate father figure)", "Dina (partner)", "JJ (Dina's son)"]
+    },
+    "allies": ["Joel", "Dina", "Jesse", "Tommy", "Maria"],
+    "enemies": ["Abby", "Washington Liberation Front", "Rattlers", "Infected"],
+    "personality": "Determined, sarcastic, fiercely loyal, resourceful and emotionally conflicted",
+    "voicedBy": "Ashley Johnson",
+    "lifeStatus": "alive",
+    "playable": true,
+    "lore": {
+      "background": "Ellie is a young survivor who is immune to the Cordyceps infection. After travelling across the United States with Joel, she settles in Jackson, Wyoming. In The Last of Us Part II, Joel's death sends her on a violent journey to Seattle in pursuit of Abby. Her search for revenge strains her relationships and forces her to confront grief, trauma and the cost of vengeance.",
+      "role": "Main playable protagonist and survivor from Jackson"
+    },
+    "abilities": {
+      "specialization": "Stealth, Survival and Improvised Combat",
+      "description": "Ellie relies on agility, careful observation, firearms and improvised equipment to survive hostile environments.",
+      "skills": [
+        {
+          "name": "Stealth",
+          "description": "Moves quietly through dangerous areas, using cover, distractions and silent takedowns."
+        },
+        {
+          "name": "Archery",
+          "description": "Uses a bow to eliminate enemies at a distance while minimizing noise."
+        },
+        {
+          "name": "Firearms",
+          "description": "Uses pistols, rifles and other weapons during encounters with infected and human enemies."
+        },
+        {
+          "name": "Crafting",
+          "description": "Creates useful supplies and improvised weapons from scavenged materials."
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/1/18/JoelTLOU2.png/revision/latest/scale-to-width/360?cb=20250422161531&path-prefix=pl",
+    "name": "Joel Miller",
+    "origin": "Texas, United States",
+    "height": "Not officially confirmed",
+    "age": "Early 50s",
+    "familyMembers": {
+      "Biological family": ["Sarah (daughter)", "Tommy (younger brother)"],
+      "Chosen family": ["Ellie (surrogate daughter figure)"]
+    },
+    "allies": ["Ellie", "Tommy", "Maria", "Residents of Jackson"],
+    "enemies": ["Infected", "Hostile survivors", "Abby's group"],
+    "personality": "Protective, pragmatic, reserved, stubborn and deeply loyal",
+    "voicedBy": "Troy Baker",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Joel is a survivor who loses his daughter Sarah during the initial outbreak of the Cordyceps pandemic. Years later, he becomes Ellie's protector while escorting her across the country. He eventually chooses to save her life at the cost of a possible attempt to develop a vaccine. In Part II, Joel lives in Jackson and attempts to repair his strained relationship with Ellie before being killed by Abby, whose father died during Joel's actions at the Firefly hospital.",
+      "role": "Major supporting character, Ellie's father figure and Tommy's brother"
+    },
+    "abilities": {
+      "specialization": "Close-Quarters Combat and Survival",
+      "description": "Joel relies on years of survival experience, physical strength and practical combat skills.",
+      "skills": [
+        {
+          "name": "Hand-to-Hand Combat",
+          "description": "Uses powerful melee techniques and environmental objects against enemies."
+        },
+        {
+          "name": "Firearms",
+          "description": "Handles pistols, rifles and shotguns with extensive practical experience."
+        },
+        {
+          "name": "Survival Instinct",
+          "description": "Recognizes dangerous situations and makes rapid decisions under pressure."
+        },
+        {
+          "name": "Resource Management",
+          "description": "Scavenges supplies, repairs equipment and adapts to difficult conditions."
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/7/72/AbbyPart2.webp/revision/latest?cb=20230621132114&path-prefix=pl",
+    "name": "Abby Anderson",
+    "origin": "United States",
+    "height": "Not officially confirmed",
+    "age": "Early 20s",
+    "familyMembers": {
+      "Biological family": ["Jerry Anderson (father)"],
+      "Chosen family": ["Lev (close companion)", "Yara (ally)"]
+    },
+    "allies": ["Lev", "Yara", "Owen", "Manny", "Mel"],
+    "enemies": ["Joel", "Ellie", "Seraphites", "Rattlers"],
+    "personality": "Determined, physically confident, stubborn, loyal and capable of compassion",
+    "voicedBy": "Laura Bailey",
+    "lifeStatus": "alive",
+    "playable": true,
+    "lore": {
+      "background": "Abby is a former Firefly and member of the Washington Liberation Front. Her father, Jerry Anderson, was a surgeon killed by Joel while preparing to operate on Ellie. Driven by revenge, Abby tracks Joel to Jackson and kills him, triggering Ellie's pursuit. In Seattle, Abby develops a bond with Lev and Yara, two young Seraphites who save her life. Her decision to protect them leads her to question her loyalty to the WLF and reconsider her own choices.",
+      "role": "Main playable protagonist, former Firefly and WLF soldier"
+    },
+    "abilities": {
+      "specialization": "Physical Combat, Firearms and Survival",
+      "description": "Abby combines exceptional strength and military training with experience surviving hostile environments.",
+      "skills": [
+        {
+          "name": "Close-Quarters Combat",
+          "description": "Uses strength, grappling and powerful strikes to defeat enemies at close range."
+        },
+        {
+          "name": "Firearms",
+          "description": "Uses military weapons, including rifles and specialized equipment acquired during her journey."
+        },
+        {
+          "name": "Military Training",
+          "description": "Applies tactical movement, combat discipline and experience from WLF operations."
+        },
+        {
+          "name": "Survival",
+          "description": "Scavenges resources, crafts supplies and navigates dangerous areas."
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/2/22/Tommy_Seattle.png/revision/latest?cb=20200625162941&path-prefix=protagonist",
+    "name": "Tommy Miller",
+    "origin": "Texas, United States",
+    "height": "Not officially confirmed",
+    "age": "Late 40s to early 50s",
+    "familyMembers": {
+      "Biological family": ["Joel Miller (older brother)", "Sarah (niece)"],
+      "Immediate family": ["Maria (wife, later estranged)"]
+    },
+    "allies": ["Joel", "Ellie", "Dina", "Jesse", "Residents of Jackson"],
+    "enemies": ["Abby", "Washington Liberation Front", "Infected"],
+    "personality": "Loyal, protective, capable, idealistic and increasingly consumed by revenge",
+    "voicedBy": "Jeffrey Pierce",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Tommy is Joel's younger brother and a former Firefly who becomes an important member of the settlement in Jackson. He helps protect the community alongside his wife Maria. After Joel is murdered, Tommy travels to Seattle to track down those responsible. His pursuit of revenge leaves lasting physical and emotional consequences, affecting his relationships with Ellie and the people closest to him.",
+      "role": "Supporting character, Joel's younger brother and defender of Jackson"
+    },
+    "abilities": {
+      "specialization": "Marksmanship, Tracking and Survival",
+      "description": "Tommy uses his experience as a survivor, soldier and patrolman to fight and track dangerous opponents.",
+      "skills": [
+        {
+          "name": "Sniper Marksmanship",
+          "description": "Uses long-range rifles with exceptional accuracy against distant targets."
+        },
+        {
+          "name": "Tracking",
+          "description": "Follows evidence and movement patterns to locate people across difficult terrain."
+        },
+        {
+          "name": "Survival",
+          "description": "Navigates dangerous environments and remains effective with limited resources."
+        },
+        {
+          "name": "Patrol Experience",
+          "description": "Applies years of experience protecting Jackson from infected and hostile survivors."
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/3/39/Dina-TLOU.png/revision/latest?cb=20210622204826&path-prefix=protagonist",
+    "name": "Dina",
+    "origin": "United States",
+    "height": "Not officially confirmed",
+    "age": "Approximately 20",
+    "familyMembers": {
+      "Immediate family": ["JJ (son)"],
+      "Close relationships": ["Ellie (partner)", "Jesse (former partner and father of JJ)"]
+    },
+    "allies": ["Ellie", "Jesse", "Tommy", "Residents of Jackson"],
+    "enemies": ["Washington Liberation Front", "Seraphites", "Infected"],
+    "personality": "Warm, witty, brave, supportive and emotionally perceptive",
+    "voicedBy": "Shannon Woodward",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Dina is a resident of Jackson and one of Ellie's closest companions. After their romantic relationship begins, she accompanies Ellie to Seattle in search of Joel's killers. Their journey tests Dina's loyalty and endurance, especially after she discovers she is pregnant. Later, Dina attempts to build a peaceful family life with Ellie and her son JJ, but Ellie's unresolved trauma threatens their future together.",
+      "role": "Major supporting character, Ellie's romantic partner and Jackson survivor"
+    },
+    "abilities": {
+      "specialization": "Survival, Firearms and Teamwork",
+      "description": "Dina combines practical survival experience with combat skills and a strong instinct to support her companions.",
+      "skills": [
+        {
+          "name": "Firearms",
+          "description": "Uses pistols and other weapons to defend herself and her allies."
+        },
+        {
+          "name": "Stealth",
+          "description": "Moves cautiously through enemy territory and helps avoid unnecessary confrontations."
+        },
+        {
+          "name": "Horse Riding",
+          "description": "Travels efficiently on horseback during patrols and long journeys."
+        },
+        {
+          "name": "Team Coordination",
+          "description": "Supports companions during combat and helps them navigate dangerous situations."
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/p__/images/b/ba/Lev-TLOU.png/revision/latest?cb=20220417061750&path-prefix=protagonist",
+    "name": "Lev",
+    "origin": "Seraphite community, Seattle",
+    "height": "Not officially confirmed",
+    "age": "13",
+    "familyMembers": {
+      "Immediate family": ["Yara (older sister)", "Unnamed mother"],
+      "Chosen family": ["Abby Anderson (protector and close companion)"]
+    },
+    "allies": ["Yara", "Abby"],
+    "enemies": ["Hostile Seraphites", "Washington Liberation Front", "Rattlers"],
+    "personality": "Brave, quiet, compassionate, determined and questioning of tradition",
+    "voicedBy": "Ian Alexander",
+    "lifeStatus": "alive",
+    "playable": false,
+    "lore": {
+      "background": "Lev is a young transgender boy who grew up in the Seraphite community of Seattle. After rejecting the role assigned to him by the group's religious traditions, he becomes a target of his own people. His older sister Yara helps him escape. Lev later meets Abby, forming an unexpected friendship that becomes central to her transformation. Together, they survive escalating violence and eventually search for a future beyond Seattle.",
+      "role": "Major supporting character, former Seraphite and Abby's companion"
+    },
+    "abilities": {
+      "specialization": "Archery, Stealth and Wilderness Survival",
+      "description": "Lev uses Seraphite training, agility and environmental awareness to survive dangerous situations.",
+      "skills": [
+        {
+          "name": "Archery",
+          "description": "Uses a bow effectively for ranged attacks and defensive support."
+        },
+        {
+          "name": "Stealth",
+          "description": "Moves quietly and uses environmental cover to avoid detection."
+        },
+        {
+          "name": "Climbing",
+          "description": "Navigates difficult structures and elevated areas with confidence."
+        },
+        {
+          "name": "Wilderness Survival",
+          "description": "Applies skills learned during his upbringing among the Seraphites."
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/3/39/Yara.png/revision/latest/scale-to-width-down/705?cb=20200622013646",
+    "name": "Yara",
+    "origin": "Seraphite community, Seattle",
+    "height": "Not officially confirmed",
+    "age": "Approximately 16",
+    "familyMembers": {
+      "Immediate family": ["Lev (younger brother)", "Unnamed mother"],
+      "Other relatives": []
+    },
+    "allies": ["Lev", "Abby"],
+    "enemies": ["Hostile Seraphites", "Washington Liberation Front"],
+    "personality": "Protective, selfless, compassionate, resilient and courageous",
+    "voicedBy": "Victoria Grace",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Yara is a young former Seraphite who risks her life to protect her younger brother Lev from their community. After the siblings escape, Yara suffers a severe injury that requires medical intervention. Abby helps them obtain treatment, creating an alliance across the conflict between the Seraphites and the WLF. Yara remains determined to protect Lev even when doing so requires enormous personal sacrifice.",
+      "role": "Supporting character, Lev's older sister and former Seraphite"
+    },
+    "abilities": {
+      "specialization": "Stealth, Survival and Protective Combat",
+      "description": "Yara possesses survival skills gained through her Seraphite upbringing and shows remarkable courage under pressure.",
+      "skills": [
+        {
+          "name": "Stealth",
+          "description": "Moves cautiously through hostile territory and avoids unnecessary attention."
+        },
+        {
+          "name": "Wilderness Survival",
+          "description": "Uses knowledge of the environment and Seraphite survival practices."
+        },
+        {
+          "name": "Situational Awareness",
+          "description": "Recognizes threats and makes quick decisions to protect herself and Lev."
+        },
+        {
+          "name": "Protective Combat",
+          "description": "Acts decisively when her brother or companions are in danger."
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/2/27/Jesse_Seattle_Profile.png/revision/latest/scale-to-width-down/250?cb=20200625032910",
+    "name": "Jesse",
+    "origin": "Jackson, Wyoming",
+    "height": "Not officially confirmed",
+    "age": "Early 20s",
+    "familyMembers": {
+      "Immediate family": ["JJ (son)"],
+      "Close relationships": ["Dina (former partner)", "Ellie (friend)"]
+    },
+    "allies": ["Ellie", "Dina", "Tommy", "Residents of Jackson"],
+    "enemies": ["Washington Liberation Front", "Infected"],
+    "personality": "Responsible, level-headed, brave, dependable and compassionate",
+    "voicedBy": "Stephen Chang",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Jesse is a reliable member of Jackson's community and a close friend of Ellie. Although his romantic relationship with Dina has ended, he continues to care about her well-being. When Ellie and Dina leave for Seattle, Jesse follows them to offer support. His calm judgment and strong sense of responsibility make him an important ally during their dangerous journey.",
+      "role": "Supporting character, Jackson patrol member and Ellie's friend"
+    },
+    "abilities": {
+      "specialization": "Patrolling, Firearms and Team Leadership",
+      "description": "Jesse is an experienced patrolman who combines practical combat skills with responsible decision-making.",
+      "skills": [
+        {
+          "name": "Firearms",
+          "description": "Uses firearms to protect companions and respond to threats."
+        },
+        {
+          "name": "Patrol Leadership",
+          "description": "Organizes patrols and helps coordinate people during dangerous situations."
+        },
+        {
+          "name": "Navigation",
+          "description": "Travels across challenging terrain and locates routes through hostile areas."
+        },
+        {
+          "name": "Teamwork",
+          "description": "Works effectively with others and prioritizes the safety of his companions."
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/evil/images/7/7d/Owen-Moore.webp/revision/latest?cb=20231120170700&path-prefix=pl",
+    "name": "Owen Moore",
+    "origin": "United States",
+    "height": "Not officially confirmed",
+    "age": "Early 20s",
+    "familyMembers": {
+      "Biological family": [],
+      "Close relationships": ["Abby (former partner)", "Mel (partner)"]
+    },
+    "allies": ["Abby", "Mel", "Manny", "Former Fireflies"],
+    "enemies": ["Hostile Seraphites", "Ellie", "Infected"],
+    "personality": "Idealistic, empathetic, conflicted, humorous and increasingly disillusioned with violence",
+    "voicedBy": "Patrick Fugit",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Owen is a former Firefly who joins the Washington Liberation Front alongside Abby and their friends. He once had a romantic relationship with Abby but later becomes involved with Mel. Unlike many members of the WLF, Owen grows increasingly uncomfortable with the endless conflict in Seattle. His desire to leave the fighting behind and search for surviving Fireflies becomes an important turning point in Abby's story.",
+      "role": "Supporting character, former Firefly and WLF soldier"
+    },
+    "abilities": {
+      "specialization": "Firearms, Survival and Navigation",
+      "description": "Owen possesses military experience but increasingly prefers finding ways to avoid conflict.",
+      "skills": [
+        {
+          "name": "Firearms",
+          "description": "Uses military weapons and applies combat training from his time with the Fireflies and WLF."
+        },
+        {
+          "name": "Navigation",
+          "description": "Plans routes and travels through dangerous environments."
+        },
+        {
+          "name": "Boat Handling",
+          "description": "Uses boats and maritime equipment while preparing to leave Seattle."
+        },
+        {
+          "name": "Survival",
+          "description": "Adapts to limited supplies and hostile conditions outside protected settlements."
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "gameId": 2,
+    "imageUrl": "https://static.wikia.nocookie.net/thelastofus/images/e/ee/Mel.png/revision/latest/scale-to-width-down/250?cb=20200625222434",
+    "name": "Mel",
+    "origin": "United States",
+    "height": "Not officially confirmed",
+    "age": "Early 20s",
+    "familyMembers": {
+      "Immediate family": ["Unborn child"],
+      "Close relationships": ["Owen Moore (partner)"]
+    },
+    "allies": ["Owen", "Abby", "Manny", "Washington Liberation Front"],
+    "enemies": ["Ellie", "Hostile Seraphites", "Infected"],
+    "personality": "Intelligent, compassionate, direct, principled and emotionally conflicted",
+    "voicedBy": "Ashly Burch",
+    "lifeStatus": "deceased",
+    "playable": false,
+    "lore": {
+      "background": "Mel is a former Firefly and skilled medic who later joins the Washington Liberation Front. She is in a relationship with Owen and becomes pregnant with his child. Although she participates in the mission against Joel, she struggles with the brutality of his death and becomes increasingly uncomfortable with Abby's actions. Her medical knowledge proves essential when Abby brings the injured Yara to the aquarium.",
+      "role": "Supporting character, WLF medic and Owen's partner"
+    },
+    "abilities": {
+      "specialization": "Medicine, Surgery and Survival",
+      "description": "Mel's greatest strength is her medical expertise, allowing her to treat serious injuries in difficult conditions.",
+      "skills": [
+        {
+          "name": "Medical Treatment",
+          "description": "Diagnoses injuries and provides treatment using available medical supplies."
+        },
+        {
+          "name": "Surgical Assistance",
+          "description": "Uses advanced medical knowledge to perform difficult procedures in improvised conditions."
+        },
+        {
+          "name": "First Aid",
+          "description": "Stabilizes injured people and responds to medical emergencies."
+        },
+        {
+          "name": "Survival",
+          "description": "Operates in dangerous environments while supporting her group."
+        }
+      ]
+    }
+  }
+]
